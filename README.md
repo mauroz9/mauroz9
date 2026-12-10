@@ -4,14 +4,14 @@
   <a href="mailto:info@quobit.es"><img src="./profile/btn-proyecto.svg" alt="Cuéntame tu proyecto: info@quobit.es"></a>
   <a href="https://www.linkedin.com/in/mauro-serrano-8b4191366"><img src="./profile/btn-linkedin.svg" alt="LinkedIn de Mauro Serrano"></a>
   <a href="https://x.com/mauroserranoo_"><img src="./profile/btn-x.svg" alt="X: @mauroserranoo_"></a>
-  <a href="https://t.me/TrainPickerBot?start=github"><img src="./profile/btn-telegram.svg" alt="Prueba TrainPicker en Telegram"></a>
+  <a href="https://trainpicker.quobit.es/"><img src="./profile/btn-trainpicker.svg" alt="Prueba TrainPicker: bot de Telegram o app"></a>
 </p>
 
 Hola, soy **Mauro**. Desarrollo software de principio a fin (backend, frontend, móvil y despliegue) y, junto a mi socio, llevo **[Quobit](https://quobit.es)**, un estudio de software en Sevilla. Hacemos webs, apps y automatizaciones a medida para empresas y particulares, sin intermediarios: hablas directamente con quien escribe el código.
 
 ## Lo que ya funciona
 
-<a href="https://trainpicker.quobit.es"><img src="./profile/card-trainpicker.svg" width="100%" alt="TrainPicker, bot de Telegram y app en producción: vigila trenes completos de Renfe y Ouigo y te avisa en cuanto se libera una plaza. Además, retrasos en tiempo real de los trenes de Renfe (Ouigo e Iryo no publican esos datos) y, en la app, un mapa de trenes en tiempo real."></a>
+<a href="https://trainpicker.quobit.es"><img src="./profile/card-trainpicker.svg" width="100%" alt="TrainPicker, en producción, con dos formas de usarlo: bot de Telegram o app que se instala desde el navegador, sin tienda ni cuenta. Avisa cuando se libera plaza en trenes completos de Renfe y Ouigo, y da los retrasos de Renfe en tiempo real, con mapa de trenes en la app (Ouigo e Iryo no publican retrasos)."></a>
 
 <p>
   <a href="https://cardeo.quobit.es"><img src="./profile/card-cardeo.svg" width="49%" alt="Cardeo, juego de cartas multijugador en producción: salas en tiempo real y cinco modos de juego."></a>
