@@ -7,8 +7,8 @@ Uso: python3 scripts/shots.py <carpeta con las capturas originales> [captura ...
      Sin nombres compone las cuatro; con nombres (trainpicker, cardeo, planabc, pwa), solo esas.
 
 Maquetas HTML (assets/shots/src/, cada una explica de dónde salen sus textos y colores):
-  trainpicker.html   el mapa de trenes de la app (captura real, trainpicker-mapa.png) y el bot
-                     en Telegram simulado, con los mensajes y botones reales del bot
+  trainpicker.html   dos pantallas reales de la app: el mapa de trenes (trainpicker-mapa.png) y
+                     la búsqueda con un tren completo para vigilar (trainpicker-busqueda.png)
   cardeo.html        miniatura que explica el juego: la peña en la mesa, cada uno con su móvil
 
 Capturas originales (repos de mauroz9), en la carpeta que se pasa como argumento:
