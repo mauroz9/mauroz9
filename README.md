@@ -11,7 +11,7 @@ Hola, soy **Mauro**. Desarrollo software de principio a fin (backend, frontend, 
 
 ## Lo que ya funciona
 
-<a href="https://trainpicker.quobit.es"><img src="./profile/card-trainpicker.svg" width="100%" alt="TrainPicker, bot de Telegram en producción: vigila trenes completos de Renfe y Ouigo y te avisa en cuanto se libera una plaza."></a>
+<a href="https://trainpicker.quobit.es"><img src="./profile/card-trainpicker.svg" width="100%" alt="TrainPicker, bot de Telegram y app en producción: vigila trenes completos de Renfe y Ouigo y te avisa en cuanto se libera una plaza. Además, retrasos en tiempo real de los trenes de Renfe (Ouigo e Iryo no publican esos datos) y, en la app, un mapa de trenes en tiempo real."></a>
 
 <p>
   <a href="https://cardeo.quobit.es"><img src="./profile/card-cardeo.svg" width="49%" alt="Cardeo, juego de cartas multijugador en producción: salas en tiempo real y cinco modos de juego."></a>

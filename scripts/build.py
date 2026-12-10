@@ -122,9 +122,10 @@ def hero():
 
 PROJECTS = {
     "trainpicker": dict(
-        title="TrainPicker", kind="Bot de Telegram", status="En producción",
-        desc="Vigila trenes completos de Renfe y Ouigo cada pocos segundos y te escribe en cuanto "
-             "alguien anula su billete, con un botón que abre la compra ya rellenada.",
+        title="TrainPicker", kind="Bot de Telegram y app", status="En producción",
+        desc="Vigila trenes completos de Renfe y Ouigo y te escribe en cuanto alguien anula su "
+             "billete. Además, te dice si tu tren de Renfe va con retraso y, en la app, lo ves "
+             "en un mapa en tiempo real (Ouigo e Iryo no publican esos datos).",
         stack="Python · API de Telegram · Docker", host="trainpicker.quobit.es",
         sticker="gratis, pruébalo"),
     "cardeo": dict(
