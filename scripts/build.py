@@ -22,7 +22,8 @@ Decisiones y su porqué (anti-slop R-31):
   con su demo, que es el producto en sí.
 - Ritmo variado: ficha ancha y dos parejas (apps en producción, paquetes de código abierto),
   en vez de cinco iguales.
-- Iconos Phosphor: los que usa quobit.es (sprite del prototipo).
+- Iconos Phosphor: los que usa quobit.es (sprite del prototipo), más train-simple del mismo set
+  (regular) para «Prueba TrainPicker», que lleva a la web donde se elige bot o app.
 - Verde de estado (--ok) solo en el punto «en producción»: es un estado real comprobado.
 """
 from __future__ import annotations
@@ -122,10 +123,12 @@ def hero():
 
 PROJECTS = {
     "trainpicker": dict(
-        title="TrainPicker", kind="Bot de Telegram", status="En producción",
-        desc="Vigila trenes completos de Renfe y Ouigo cada pocos segundos y te escribe en cuanto "
-             "alguien anula su billete, con un botón que abre la compra ya rellenada.",
-        stack="Python · API de Telegram · Docker", host="trainpicker.quobit.es",
+        title="TrainPicker", kind="Bot de Telegram y app", status="En producción",
+        desc="Dos formas de usarlo: el bot de Telegram o la app, que se instala desde el navegador "
+             "sin tienda ni cuenta. Avisa cuando se libera plaza en trenes completos de Renfe y "
+             "Ouigo, y da los retrasos de Renfe, con mapa en la app (Ouigo e Iryo no publican "
+             "retrasos).",
+        stack="Python · Telegram · JavaScript · Web Push · Docker", host="trainpicker.quobit.es",
         sticker="gratis, pruébalo"),
     "cardeo": dict(
         title="Cardeo", kind="Juego multijugador", status="En producción",
@@ -249,7 +252,7 @@ BUTTONS = [  # (fichero, texto, icono, primario)
     ("btn-proyecto", "Cuéntame tu proyecto", "arrow-right", True),
     ("btn-linkedin", "LinkedIn", "linkedin-logo", False),
     ("btn-x", "@mauroserranoo_", "x-logo", False),
-    ("btn-telegram", "Prueba TrainPicker", "telegram-logo", False),
+    ("btn-trainpicker", "Prueba TrainPicker", "train-simple", False),
 ]
 
 

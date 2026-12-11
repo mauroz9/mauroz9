@@ -2,11 +2,13 @@
 """Compone las capturas de producto de las fichas (assets/shots/*.jpg, 1120×700) a partir de
 pantallas reales de cada app, no de su landing.
 
-Uso: python3 scripts/shots.py <carpeta con las capturas originales>
+Uso: python3 scripts/shots.py <carpeta con las capturas originales> [captura ...]
      (requiere Pillow y Google Chrome, que renderiza las maquetas HTML)
+     Sin nombres compone las cuatro; con nombres (trainpicker, cardeo, planabc, pwa), solo esas.
 
 Maquetas HTML (assets/shots/src/, cada una explica de dónde salen sus textos y colores):
-  trainpicker.html   el bot en Telegram simulado, con los mensajes y botones reales del bot
+  trainpicker.html   dos pantallas reales de la app: el mapa de trenes (trainpicker-mapa.png) y
+                     la búsqueda con un tren completo para vigilar (trainpicker-busqueda.png)
   cardeo.html        miniatura que explica el juego: la peña en la mesa, cada uno con su móvil
 
 Capturas originales (repos de mauroz9), en la carpeta que se pasa como argumento:
@@ -105,10 +107,12 @@ def pwa(src: Path) -> Image.Image:
 
 
 def main():
-    if len(sys.argv) != 2:
+    if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    src = Path(sys.argv[1])
+    src, only = Path(sys.argv[1]), set(sys.argv[2:])
     for name, fn in (("trainpicker", trainpicker), ("cardeo", cardeo), ("planabc", planabc), ("pwa", pwa)):
+        if only and name not in only:
+            continue
         fn(src).convert("RGB").save(OUT / f"{name}.jpg", "JPEG", quality=84, optimize=True, progressive=True)
         print("ok ->", OUT / f"{name}.jpg")
 
